@@ -2,7 +2,7 @@
 
 Um projeto prático desenvolvido com o intuito de estudar certas funcionalidades básicas do ReactJS em sua versão 19. Seu objetivo é ser um app onde reúne vários eventos de TI.
 
-![]("https://github.com/user-attachments/assets/b990969d-4d3e-4c19-8ae8-2d1fd01ff506")
+![]("https://github.com/user-attachments/assets/b990969d-4d3e-4c19-8ae8-2d1fd01ff506?raw=true")
 
 ## 🔨 Funcionalidades do projeto
 
