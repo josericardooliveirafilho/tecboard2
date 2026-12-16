@@ -2,7 +2,7 @@
 
 Um projeto prático desenvolvido com o intuito de estudar certas funcionalidades básicas do ReactJS em sua versão 19. Seu objetivo é ser um app onde reúne vários eventos de TI.
 
-![]("./banner-projeto.png")
+![](banner-projeto.png)
 
 ## 🔨 Funcionalidades do projeto
 
